@@ -1,0 +1,11 @@
+tkinter  
+sounddevice
+soundfile
+requests
+pygame
+aiohttp
+pydub
+SpeechRecognition
+groq
+google-generativeai
+openai
